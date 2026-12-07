@@ -1,0 +1,10 @@
+BTC $46.7k: -46% from Sept 23's $86,183, -28% in four sessions to Dec 6. The $40,811 low on Dec 5 was a Saturday print, US ETFs shut.
+
+Narrative, not cash flow: the Dec 2 NSA quantum advisory named no algorithm, no immediate threat.
+
+- ETF flows: -$1.8B in the week to Dec 4, 2nd-worst ever; -$7.8B over six weeks, 85% IBIT.
+- Leverage never rebuilt: perp OI 38.0k to 31.0k BTC, funding ~0%, shorts 67% of Dec 6 liquidations.
+- Realized price $52,250 broke Dec 4, first since Jan 2023, now overhead.
+- FOMC Dec 9 (3.75-4.00%, new dot plot), last scheduled catalyst. Halving supply is noise, 450 BTC/day.
+
+Flushed leverage floors it, trapped supply caps it: $49,000 on Christmas Day, 60% confidence, $42k-$56k. Wrong if a named ECDSA break lands (sub-$30k) or ETF flows flip positive (over $56k).
